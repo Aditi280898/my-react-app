@@ -10,6 +10,9 @@ useState is a React Hook used to store and update data.
 ## Syntax
 
 const [state, setState] = useState(initialValue);
+state → current text ko store karta hai.
+setState → text ko update karta hai.
+useState() → initial value set karta hai.
 
 ## Example
 
@@ -43,6 +46,15 @@ src/
 ├── App.jsx
 ├── App.css
 └── main.jsx
+## React component ka structure hamesha kuch aisa hota hai:
+function App() {
+  // ✅ State
+  // ✅ Functions
+
+  return (
+    // ✅ JSX
+  );
+}
 
 ## ▶️ Run the Project
 
