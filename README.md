@@ -2,9 +2,25 @@
 
 ## 📖 About
 This project is created to practice the React `useState` Hook.
+# useState
+
+## Definition
+useState is a React Hook used to store and update data.
+
+## Syntax
+
+const [state, setState] = useState(initialValue);
+
+## Example
+
+const [count, setCount] = useState(0);
+
+## Interview Question
+Q. What is useState?
+A. It is a React Hook used for managing state in functional components.
 
 ## 🚀 What I Learned
-- What is `useState`
+- What is `useState` ()
 - How to create state
 - How to update state
 - How to handle button click events
