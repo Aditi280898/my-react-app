@@ -10,9 +10,9 @@ useState is a React Hook used to store and update data.
 ## Syntax
 
 const [state, setState] = useState(initialValue);
-state → current text ko store karta hai.
-setState → text ko update karta hai.
-useState() → initial value set karta hai.
+- state → current text ko store karta hai.
+- setState → text ko update karta hai.
+- useState() → initial value set karta hai.
 
 ## Example
 
